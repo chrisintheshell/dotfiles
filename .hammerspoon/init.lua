@@ -19,7 +19,7 @@ hs.hotkey.bind(alt_hyper, "1", function()
 end)
 
 hs.hotkey.bind(alt_hyper, "2", function()
-	hs.application.launchOrFocus("Microsoft Outlook")
+	hs.application.launchOrFocus("Mail")
 end)
 
 hs.hotkey.bind(alt_hyper, "3", function()
@@ -34,8 +34,16 @@ hs.hotkey.bind(alt_hyper, "5", function()
 	hs.application.launchOrFocus("Things3")
 end)
 
+hs.hotkey.bind(hyper, "A", function()
+	hs.application.launchOrFocus("Amp")
+end)
+
 hs.hotkey.bind(alt_hyper, "C", function()
 	hs.application.launchOrFocus("Fantastical")
+end)
+
+hs.hotkey.bind(alt_hyper, "D", function()
+	hs.application.launchOrFocus("Discord")
 end)
 
 hs.hotkey.bind(alt_hyper, "E", function()
@@ -55,7 +63,7 @@ end
 hs.hotkey.bind(alt_hyper, "F", openFirefoxTabSearch)
 
 --hs.hotkey.bind(alt_hyper, "G", function()
---	hs.application.launchOrFocus("Ghostty")
+--	hs.application.launchOrFocus("Rex Beta")
 --end)
 
 -- Hotkey to copy message ID from an email using message:// URL scheme

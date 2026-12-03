@@ -2,12 +2,12 @@ font-family = "Geist Mono"
 font-style-bold = "Bold"
 font-style-italic = "Medium Italic"
 font-style-bold-italic = "Bold Italic"
-font-size = 12.2
+font-size = 12.5
 #theme = Material Design Colors
 #background = #263238
 #foreground = #eceff1
-#selection-foreground = cell-background
-#selection-background = cell-foreground
+selection-foreground = #eceff1
+selection-background = #505b60
 adjust-cursor-thickness = 300%
 cursor-color = cell-foreground
 cursor-style = block
@@ -23,9 +23,10 @@ notify-on-command-finish-action = no-bell,notify
 link-url = true
 maximize = true
 keybind = global:ctrl+escape=toggle_quick_terminal
-keybind = global:ctrl+`=toggle_quick_terminal
-#keybind = cmd+shift+l=text:sh -c "tmux attach -t local || tmux new -s local \\; new-window \\; new-window \\; new-window \\; select-window -t 3 \\; split-window -h \\; select-pane -t 1 \\; split-window -v \\;"\n
-#keybind = cmd+shift+r=text:sh -c "tmux new-session -d -s remote"\n
+keybind = global:ctrl+cmd+g=toggle_quick_terminal
+#keybind = global:ctrl+`=toggle_quick_terminal
+keybind = cmd+shift+l=text:sh -c "tmux attach -t local || tmux new -s local \\; new-window \\; new-window \\; new-window \\; select-window -t 3 \\; split-window -h \\; select-pane -t 1 \\; split-window -v \\;"\n
+keybind = cmd+shift+r=text:sh -c "tmux new-session -d -s remote"\n
 #keybind = global:ctrl+cmd+g=toggle_visibility
 
 # Vim-mode keybindings for Ghostty.
@@ -85,7 +86,7 @@ clipboard-read = allow
 clipboard-write = allow
 copy-on-select = clipboard
 confirm-close-surface = false
-#initial-window = false
+initial-window = false
 quick-terminal-position = bottom
 quick-terminal-size = 100%
 quick-terminal-screen = macos-menu-bar
@@ -102,7 +103,7 @@ macos-auto-secure-input = true
 macos-secure-input-indication = true
 macos-shortcuts = ask
 auto-update = check
-auto-update-channel = tip
+#auto-update-channel = tip
 scrollbar = never
 
 background = #263238

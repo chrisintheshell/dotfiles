@@ -1,9 +1,11 @@
 {
     "global": { "show_in_menu_bar": false },
+    "machine_specific": { "krbn-ca762ccb-5ab1-4a2d-9fc4-4398a15371c0": { "external_editor_path": "/Applications/OpenInNeovim.app" } },
     "profiles": [
         {
             "complex_modifications": {
                 "rules": [
+                    { "eval_js": "// JavaScript must be written in ECMAScript 5.1.\n\nfunction main() {\n  return {\n    description: 'Tap Control alone to send Escape',\n    manipulators: [\n      tapEscape('left_control'),\n      tapEscape('right_control'),\n    ],\n  }\n}\n\nfunction tapEscape(keyCode) {\n  return {\n    type: 'basic',\n    from: {\n      key_code: keyCode,\n      modifiers: {\n        optional: ['any'],\n      },\n    },\n    to: [\n      {\n        key_code: keyCode,\n        lazy: true,\n      },\n    ],\n    to_if_alone: [\n      {\n        key_code: 'escape',\n      },\n    ],\n    parameters: {\n      'basic.to_if_alone_timeout_milliseconds': 250,\n    },\n  }\n}\n\nmain()\n" },
                     {
                         "description": "Left ctrl + hjkl to arrow keys Vim",
                         "manipulators": [
@@ -295,6 +297,68 @@
                             "to": [{ "key_code": "left_control" }]
                         }
                     ]
+                },
+                {
+                    "fn_function_keys": [
+                        {
+                            "from": { "key_code": "f1" },
+                            "to": [{ "key_code": "f1" }]
+                        },
+                        {
+                            "from": { "key_code": "f2" },
+                            "to": [{ "key_code": "f2" }]
+                        },
+                        {
+                            "from": { "key_code": "f3" },
+                            "to": [{ "key_code": "f3" }]
+                        },
+                        {
+                            "from": { "key_code": "f4" },
+                            "to": [{ "key_code": "f4" }]
+                        },
+                        {
+                            "from": { "key_code": "f5" },
+                            "to": [{ "key_code": "f5" }]
+                        },
+                        {
+                            "from": { "key_code": "f6" },
+                            "to": [{ "key_code": "f6" }]
+                        },
+                        {
+                            "from": { "key_code": "f7" },
+                            "to": [{ "key_code": "f7" }]
+                        },
+                        {
+                            "from": { "key_code": "f8" },
+                            "to": [{ "key_code": "f8" }]
+                        },
+                        {
+                            "from": { "key_code": "f9" },
+                            "to": [{ "key_code": "f9" }]
+                        },
+                        {
+                            "from": { "key_code": "f10" },
+                            "to": [{ "key_code": "f10" }]
+                        },
+                        {
+                            "from": { "key_code": "f11" },
+                            "to": [{ "key_code": "f11" }]
+                        },
+                        {
+                            "from": { "key_code": "f12" },
+                            "to": [{ "key_code": "f12" }]
+                        }
+                    ],
+                    "identifiers": {
+                        "is_game_pad": true,
+                        "is_keyboard": true,
+                        "is_pointing_device": true,
+                        "product_id": 4112,
+                        "vendor_id": 13364
+                    },
+                    "ignore": false,
+                    "ignore_vendor_events": true,
+                    "manipulate_caps_lock_led": false
                 }
             ],
             "name": "Default profile",

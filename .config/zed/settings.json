@@ -21,7 +21,7 @@
     "provider": "zed"
   },
   "icon_theme": "Zed (Default)",
-  "theme": "City Lights",
+  "theme": "Zedokai (Filter Machine)",
 
   "experimental.theme_overrides": {
     "syntax": {
